@@ -1,0 +1,14 @@
+pandas
+numpy
+matplotlib
+seaborn
+regex  # used implicitly via `re`
+unicodedata2  # fallback for older Python versions, if needed
+python-Levenshtein
+rapidfuzz
+scikit-learn
+rouge-score
+rouge  # optional: some versions of `rouge` are not well-maintained; consider using only `rouge-score`
+geopy
+google-cloud-bigquery
+
