@@ -10,11 +10,20 @@ The work focuses on applying data-driven approaches to understand user behavior,
 ---
 
 ## 🎯 Objectives
-- Analyze user interaction and session-level data
-- Evaluate accommodation attributes and ranking factors
-- Build and compare predictive models
+- Evaluate accommodation attributes
 - Generate actionable insights for product and business teams
 - Demonstrate end-to-end analytical workflows suitable for real-world environments
+
+---
+
+## 📌 Key Topics Covered
+- Text Summarisation of Verbose Descriptions
+- Verify the correctness of accommodation names, accommodation types and geocodes
+- Popular Choice Badge - Data review Analysis
+- Analysis on accommodations having multiple chains
+- Hotel Highlights Process improvement & accuracy check
+- Similarity checks on trv data and current results of Gold Standard
+
 
 ---
 
