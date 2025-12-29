@@ -3,26 +3,34 @@
 ## 📊 Overview
 This repository contains a curated set of data analysis and data science projects inspired by real-world problems similar to those encountered in large-scale travel and accommodation platforms like **Trivago**.
 
-The work focuses on applying data-driven approaches to understand user behavior, evaluate accommodation attributes, and support product and business decisions using analytics and machine learning techniques.
+The projects showcase end-to-end analytical workflows using data-driven approaches to understand user behavior, evaluate accommodation content, and support product and business decisions through analytics, experimentation, and machine learning.
 
 > ⚠️ Note: All data used in this repository is either anonymized, synthetic, or publicly shareable. No proprietary or confidential company data is included.
 
 ---
 
 ## 🎯 Objectives
-- Evaluate accommodation attributes
-- Generate actionable insights for product and business teams
-- Demonstrate end-to-end analytical workflows suitable for real-world environments
+- Analyze accommodation content and user engagement to generate actionable insights for product and business teams.
+- Apply NLP and machine learning techniques to improve content quality, deduplication, and standardization.
+- Design and evaluate experiments (A/B and C-tests) to optimize user experience and inform product strategy.
+- Ensure data integrity and operational efficiency through geolocation validation, chain assignment logic, and gold-standard verification.
+- Demonstrate robust, scalable analytical workflows applicable to real-world, large-scale platforms.
 
 ---
 
 ## 📌 Key Topics Covered
-- Text Summarisation of Verbose Descriptions
-- Verify the correctness of accommodation names, accommodation types and geocodes
-- Popular Choice Badge - Data review Analysis
-- Analysis on accommodations having multiple chains
-- Hotel Highlights Process improvement & accuracy check
-- Similarity checks on trv data and current results of Gold Standard
+
+- Text Summarization for verbose descriptions: Built extractive (NLTK, TF-IDF, clustering) and abstractive (BART, T5) models to generate concise, user-friendly accommodation descriptions.
+
+- Experimentation & Analysis: Designed and analyzed A/B and C-tests to evaluate content changes across desktop and mobile platforms, measuring engagement and bounce rates.
+
+- Content Optimization: Refined “Popular Choice” badge logic and supported experimental rollouts to improve user interaction.
+
+- Geolocation Validation: Verified accommodation coordinates using haversine calculations and ISO mapping, submitting corrections for pipeline integration.
+
+- Deduplication & Standardization: Applied BERT embeddings, cosine similarity, and string similarity metrics (Jaccard, Levenshtein) to remove redundant content and standardize accommodation names.
+
+- Chain & Data Integrity: Enhanced logic for chain assignments and contributed to a Gold Standard validation framework for names, types, and geo-codes.
 
 
 ---
